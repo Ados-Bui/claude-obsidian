@@ -29,12 +29,12 @@ These snippets are distributed under the GPL-2.0 license. Per GPL-2.0 terms, any
 
 The following Obsidian community plugins ship with this vault as pre-installed binaries. They are the property of their respective authors and are distributed here solely to reduce setup friction. Users should verify license terms via each plugin's repository.
 
-| Plugin | Author | Repository |
-|--------|--------|-----------|
-| Calendar | Liam Cain | https://github.com/liamcain/obsidian-calendar-plugin |
-| Thino | Boninall (Quorafind) | https://github.com/Quorafind/Obsidian-Thino |
-| Obsidian Excalidraw | Zsolt Viczian | https://github.com/zsviczian/obsidian-excalidraw-plugin |
-| Obsidian Banners | Danny Hernandez | https://github.com/noatpad/obsidian-banners |
+| Plugin              | Author               | Repository                                              |
+| ------------------- | -------------------- | ------------------------------------------------------- |
+| Calendar            | Liam Cain            | https://github.com/liamcain/obsidian-calendar-plugin    |
+| Thino               | Boninall (Quorafind) | https://github.com/Quorafind/Obsidian-Thino             |
+| Obsidian Excalidraw | Zsolt Viczian        | https://github.com/zsviczian/obsidian-excalidraw-plugin |
+| Obsidian Banners    | Danny Hernandez      | https://github.com/noatpad/obsidian-banners             |
 
 `obsidian-excalidraw-plugin/main.js` is **not** included in this repository. It is downloaded automatically by `bin/setup-vault.sh` from the plugin's official GitHub releases.
 

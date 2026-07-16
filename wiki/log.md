@@ -19,6 +19,11 @@ Navigation: [[index]] | [[hot]] | [[overview]]
 
 Append-only. New entries go at the TOP. Never edit past entries.
 
+## [2026-07-15] save | ManageEngine
+- Type: concept
+- Location: wiki/concepts/ManageEngine.md
+- From: conversation on ManageEngine IT management suite (Endpoint Central, OpManager, ServiceDesk Plus)
+
 Entry format: `## [YYYY-MM-DD] operation | Title`
 
 Parse recent entries: `grep "^## \[" wiki/log.md | head -10`
