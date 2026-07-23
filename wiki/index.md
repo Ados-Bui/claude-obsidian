@@ -29,6 +29,13 @@ Navigation: [[overview]] | [[log]] | [[hot]] | [[dashboard]] | [[Wiki Map]] | [[
 
 ---
 
+## Daily Tasks
+
+- [[daily/_index|Daily Tasks]] — task nhận theo ngày; note `YYYY-MM-DD` cho mỗi ngày
+- [[2026-07-20]] — FIM: viết lại baseline + task anh Quang giao
+
+---
+
 ## Concepts
 
 - [[ManageEngine]] — IT management suite: Endpoint Central (UEM), OpManager (network/app monitoring), ServiceDesk Plus (ITSM) (status: developing)
@@ -70,6 +77,13 @@ Navigation: [[overview]] | [[log]] | [[hot]] | [[dashboard]] | [[Wiki Map]] | [[
 ## Questions
 
 - [[How does the LLM Wiki pattern work]] — how the pattern works and why it outperforms RAG at human scale (status: developing)
+- [[Research - ManageEngine Retention and Decommission]] — retention defaults + decommission flow across Endpoint Central / OpManager / ServiceDesk Plus (status: developing)
+
+---
+
+## References
+
+- [[server-naming-convention]] — quy tắc đặt tên server: `[fc/op][s][l/w][name+service]` (status: developing)
 
 ---
 

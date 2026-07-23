@@ -2,7 +2,7 @@
 type: concept
 title: "ManageEngine"
 created: 2026-07-15
-updated: 2026-07-15
+updated: 2026-07-20
 tags:
   - tools
   - it-management
@@ -11,6 +11,8 @@ tags:
 status: developing
 related:
   - "[[index]]"
+  - "[[Research - ManageEngine Retention and Decommission]]"
+  - "[[server-naming-convention]]"
 ---
 
 # ManageEngine
@@ -37,6 +39,9 @@ Chức năng chính:
 - Inventory — kiểm kê phần cứng, phần mềm, license
 
 Hỗ trợ Windows, macOS, Linux, iOS, Android.
+
+> [!note] Vị trí Custom Group
+> `Admin → Global Settings → Custom Group`
 
 ## OpManager
 
@@ -70,8 +75,10 @@ OpManager phát hiện sự cố
 
 ## Câu hỏi cần tìm hiểu
 
-- [ ] Khi xoá server khỏi Endpoint Central, record giữ lại bao lâu?
-- [ ] OpManager lưu historical data (metrics, alerts) bao lâu mặc định?
-- [ ] ServiceDesk Plus giữ ticket/asset record của server đã retire bao lâu?
-- [ ] Quy trình chuẩn để decommission server trên cả 3 hệ thống?
-- [ ] Retention policy mặc định vs. custom cho từng product?
+> Đã research 2026-07-20 → xem chi tiết [[Research - ManageEngine Retention and Decommission]]. Tóm tắt bên dưới.
+
+- [x] Khi xoá server khỏi Endpoint Central, record giữ lại bao lâu? → **Không có default theo ngày**; do Inactive Computer Policy (admin nhập `n` ngày). Purge DB thực tế chưa xác nhận.
+- [x] OpManager lưu historical data bao lâu mặc định? → **Raw 7 ngày / Hourly 30 ngày / Daily 365 ngày + 10.000 alarm gần nhất**. Cấu hình: Settings → General Settings → Database Maintenance.
+- [x] ServiceDesk Plus giữ ticket/asset record retire bao lâu? → **Không default**; ticket dùng Scheduled Archiving/Deletion theo criteria, asset dùng Asset State (Expired/Disposed = giữ historic, nhả license).
+- [x] Quy trình chuẩn decommission trên cả 3 hệ thống? → Không có one-click; quy trình đề xuất: SDP change → OpManager unmanage → Endpoint Central delete SoM → SDP set Expired/Disposed.
+- [x] Retention mặc định vs custom? → Chỉ OpManager tự purge theo thời gian; Endpoint Central + SDP **mặc định giữ vô thời hạn**, phải chủ động dựng policy.

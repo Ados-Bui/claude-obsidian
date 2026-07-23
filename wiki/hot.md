@@ -1,7 +1,7 @@
 ---
 type: meta
 title: "Hot Cache"
-updated: 2026-05-17T04:30:00
+updated: 2026-07-20T00:00:00
 tags:
   - meta
   - hot-cache
@@ -19,6 +19,8 @@ related:
 Navigation: [[index]] | [[log]] | [[overview]]
 
 ## Last Updated
+
+2026-07-20: **Autoresearch → [[Research - ManageEngine Retention and Decommission]]** — closed all 5 open questions on [[ManageEngine]]. Key: OpManager có default retention cứng (raw 7d / hourly 30d / daily 365d + 10k alarms, tại Settings → General Settings → Database Maintenance); Endpoint Central & ServiceDesk Plus **không có default theo thời gian** — retention là admin policy (Inactive Computer Policy; Scheduled Data Deletion/Archiving), asset retire qua Asset State Expired/Disposed (giữ historic, nhả license). Không có one-click cross-product decommission.
 
 2026-07-15: **Saved [[ManageEngine]] concept page** — covers three core ManageEngine products: Endpoint Central (unified endpoint management), OpManager (network + application monitoring), ServiceDesk Plus (ITSM). Filed to `wiki/concepts/ManageEngine.md`.
 

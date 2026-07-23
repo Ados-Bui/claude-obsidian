@@ -19,6 +19,14 @@ Navigation: [[index]] | [[hot]] | [[overview]]
 
 Append-only. New entries go at the TOP. Never edit past entries.
 
+## [2026-07-20] autoresearch | ManageEngine Retention & Decommission
+- Type: synthesis
+- Location: wiki/questions/Research - ManageEngine Retention and Decommission.md
+- Rounds: 2 (3 broad searches + 3 doc fetches + 1 gap-fill search)
+- Findings: OpManager default retention 7/30/365d + 10k alarms (high); Endpoint Central & ServiceDesk Plus have NO time-based default (admin policy only); asset retire via Asset State Expired/Disposed
+- Cross-linked: [[ManageEngine]] (5 open questions closed)
+- Sources: OpManager DB Maintenance, EC Inactive Computer Policy, SDP Data Archiving + Asset State
+
 ## [2026-07-15] save | ManageEngine
 - Type: concept
 - Location: wiki/concepts/ManageEngine.md

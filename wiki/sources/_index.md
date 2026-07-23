@@ -39,4 +39,10 @@ All source pages — summaries of ingested documents, transcripts, articles, and
 
 ---
 
+## Process Surveys
+
+- [[vtv-khao-sat-quy-trinh-t7-2026|VTV — Khảo sát quy trình TCKT (T7.2026)]] — 5 quy trình TCKT của Trung tâm Công nghệ và Truyền dẫn Phát sóng VTV; đầu vào cho giải pháp VTV ([[2026-07-21]]).
+
+---
+
 ## Add new sources here after each ingest.
