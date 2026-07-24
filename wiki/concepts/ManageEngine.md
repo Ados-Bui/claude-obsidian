@@ -12,6 +12,7 @@ status: developing
 related:
   - "[[index]]"
   - "[[Research - ManageEngine Retention and Decommission]]"
+  - "[[Checklist Hiện trạng Endpoint Central]]"
   - "[[server-naming-convention]]"
 ---
 
@@ -39,6 +40,8 @@ Chức năng chính:
 - Inventory — kiểm kê phần cứng, phần mềm, license
 
 Hỗ trợ Windows, macOS, Linux, iOS, Android.
+
+→ **[[Checklist Hiện trạng Endpoint Central]]** — bảng kiểm tra toàn bộ hiện trạng: agent health, patch, inventory, cấu hình, bảo mật.
 
 > [!note] Vị trí Custom Group
 > `Admin → Global Settings → Custom Group`
