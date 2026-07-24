@@ -65,21 +65,21 @@ cả 3 hạng mục đều chưa đưuocj cấu hình trong hệ thống
 
 Xem tại: **Configurations** và **Software Deployment**
 
-| Hạng mục                                 | Giá trị                |
-| ---------------------------------------- | ---------------------- |
-| Tổng gói phần mềm (Packages) đã tạo      | `[.........]` gói      |
-| Cấu hình đang áp dụng thành công         | `[.........]` cấu hình |
-| Cấu hình triển khai lỗi (Failed Targets) | `[.........]`          |
+| Hạng mục                                 | Giá trị    |
+| ---------------------------------------- | ---------- |
+| Tổng gói phần mềm (Packages) đã tạo      | 1 gói      |
+| Cấu hình đang áp dụng thành công         | 4 cấu hình |
+| Cấu hình triển khai lỗi (Failed Targets) | 5          |
 
 ## 5. Kiểm tra Tuân thủ Bảo mật & Hỗ trợ (Security & Remote Control)
 
 Xem tại: **Tools → Remote Control**
 
-| Hạng mục | Giá trị |
-|---|---|
-| User Confirmation khi remote | `[ ] Đã bật` / `[ ] Đang tắt` |
-| Máy loại trừ (Exclude — remote không cần hỏi) | `[.........]` máy |
-| Screen Recording phiên remote | `[ ] Có` / `[ ] Không` |
+| Hạng mục                                      | Giá trị                       |
+| --------------------------------------------- | ----------------------------- |
+| User Confirmation khi remote                  | `[ ] Đã bật` / `[X] Đang tắt` |
+| Máy loại trừ (Exclude — remote không cần hỏi) | 0 máy                         |
+| Screen Recording phiên remote                 | `[ ] Có` / `[X] Không`        |
 
 ---
 
