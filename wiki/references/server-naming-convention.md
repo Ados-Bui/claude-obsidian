@@ -26,14 +26,14 @@ Quy tắc đặt tên server nội bộ. Tên ghép liền không dấu, đọc 
 
 ## Bảng ký hiệu
 
-| Vị trí | Ký hiệu | Ý nghĩa |
-|---|---|---|
-| Hạ tầng | `fc` | FCI **c**loud |
-| Hạ tầng | `op` | **o**n-**p**remise |
-| Loại | `s` | server |
-| Hệ điều hành | `l` | linux |
-| Hệ điều hành | `w` | windows |
-| Phần tự do | — | `name` + `service` (tên hệ thống + vai trò dịch vụ, ví dụ `db`, `web`) |
+| Vị trí       | Ký hiệu | Ý nghĩa                                                                |
+| ------------ | ------- | ---------------------------------------------------------------------- |
+| Hạ tầng      | `fc`    | FCI **c**loud                                                          |
+| Hạ tầng      | `op`    | **o**n-**p**remise                                                     |
+| Loại         | `s`     | server                                                                 |
+| Hệ điều hành | `l`     | linux                                                                  |
+| Hệ điều hành | `w`     | windows                                                                |
+| Phần tự do   | —       | `name` + `service` (tên hệ thống + vai trò dịch vụ, ví dụ `db`, `web`) |
 
 ## Ví dụ
 

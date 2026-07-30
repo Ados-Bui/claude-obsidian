@@ -55,6 +55,8 @@ Giám sát network và server. Hai module chính:
 
 Cung cấp real-time dashboard, cảnh báo theo ngưỡng (threshold-based alerting), báo cáo capacity planning.
 
+→ **[[Checklist Hiện trạng OpManager]]** — bảng kiểm tra: inventory, alarms, hiệu năng/ngưỡng, retention DB, discovery.
+
 ## ServiceDesk Plus
 
 Nền tảng IT service management (ITSM) theo ITIL. Bao gồm:
@@ -66,6 +68,8 @@ Nền tảng IT service management (ITSM) theo ITIL. Bao gồm:
 - Self-service portal — người dùng tự tạo ticket
 
 Tích hợp với Endpoint Central và OpManager: alert từ OpManager tự động tạo ticket trong ServiceDesk Plus.
+
+→ **[[Checklist Hiện trạng ServiceDesk Plus]]** — bảng kiểm tra: incident/SLA, problem/change, asset/CMDB, tự động hóa, data archiving.
 
 ## Vòng lặp tích hợp
 
