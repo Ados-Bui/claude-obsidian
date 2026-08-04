@@ -20,6 +20,8 @@ Navigation: [[index]] | [[log]] | [[overview]]
 
 ## Last Updated
 
+2026-08-04: **Saved [[servicedesk-cmdb-ci-types]]** — nơi tạo CI Type trong ServiceDesk Plus: Admin ⚙️ → Customization → CMDB → tab CI Types (`itdesk.fpt.com/app#/admin/ci-types/`), nút "New" để tạo. Cây nhánh `Computer` (cmdb_computer): con là **Server** (File Server, IBM Mainframe, UNIX Server, Windows Server) và **Workstation** (IBM/UNIX/Windows Workstation); UNIX Server và UNIX Workstation còn mở rộng sâu hơn.
+
 2026-07-20: **Autoresearch → [[Research - ManageEngine Retention and Decommission]]** — closed all 5 open questions on [[ManageEngine]]. Key: OpManager có default retention cứng (raw 7d / hourly 30d / daily 365d + 10k alarms, tại Settings → General Settings → Database Maintenance); Endpoint Central & ServiceDesk Plus **không có default theo thời gian** — retention là admin policy (Inactive Computer Policy; Scheduled Data Deletion/Archiving), asset retire qua Asset State Expired/Disposed (giữ historic, nhả license). Không có one-click cross-product decommission.
 
 2026-07-15: **Saved [[ManageEngine]] concept page** — covers three core ManageEngine products: Endpoint Central (unified endpoint management), OpManager (network + application monitoring), ServiceDesk Plus (ITSM). Filed to `wiki/concepts/ManageEngine.md`.

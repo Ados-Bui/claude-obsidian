@@ -19,6 +19,13 @@ Navigation: [[index]] | [[hot]] | [[overview]]
 
 Append-only. New entries go at the TOP. Never edit past entries.
 
+## [2026-08-04] save | ServiceDesk Plus — CMDB CI Types (Computer branch)
+- Type: reference
+- Location: wiki/references/servicedesk-cmdb-ci-types.md
+- From: conversation on nơi tạo CI Type trong ServiceDesk Plus + cây phân cấp Computer/Server/Workstation
+- Update: bổ sung schema bản ghi CI `cmdb_computer_device` (field hệ thống + udf_fields + JSON mẫu `fcdw-fho-00002`)
+- Cross-linked: [[ManageEngine]], [[servicedesk-plus-checklist]]
+
 ## [2026-07-20] autoresearch | ManageEngine Retention & Decommission
 - Type: synthesis
 - Location: wiki/questions/Research - ManageEngine Retention and Decommission.md

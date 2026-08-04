@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "wiki/references/server-naming-convention.md",
+                "file": "wiki/log.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "server-naming-convention"
+              "title": "log"
             }
           }
         ]
@@ -78,7 +78,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 489.50418853759766
   },
   "right": {
     "id": "7092b65be1e76349",
@@ -193,20 +193,35 @@
   },
   "active": "e842c14125d6bed2",
   "lastOpenFiles": [
-    "wiki/references/opmanager-checklist.md",
-    "wiki/references/methodology-modes.md",
-    "wiki/references/server-naming-convention.md",
+    "wiki/index.md",
     "wiki/references/endpoint-central-checklist.md",
-    "wiki/Wiki Map.md",
-    "wiki/meta/lint-report-2026-07-29.md",
+    "wiki/references/methodology-modes.md",
+    "wiki/references/opmanager-checklist.md",
+    "wiki/references/server-naming-convention.md",
     "wiki/references/servicedesk-plus-checklist.md",
-    "wiki/concepts/ManageEngine.md",
-    "wiki/daily/2026-07-21.md",
+    "wiki/references/transport-fallback.md",
+    "wiki/sources/vtv-khao-sat-quy-trinh-t7-2026.md",
+    "wiki/sources/claude-obsidian-ecosystem-research.md",
+    "wiki/sources/_index.md",
+    "wiki/Wiki Map.canvas",
+    "wiki/Wiki Map.md",
     "wiki/daily/2026-07-23.md",
+    "wiki/daily/2026-07-21.md",
     "wiki/daily/2026-07-20.md",
+    "outputs/Ke-hoach-tu-hoc-ManageEngine.pdf",
+    "commands/wiki.md",
+    "commands/save.md",
+    "commands/canvas.md",
+    "commands/autoresearch.md",
+    "docs/methodology-modes-guide.md",
+    "docs/install-guide.pdf",
+    "docs/install-guide.md",
+    "docs/dragonscale-guide.md",
+    "docs/compound-vault-guide.md",
+    "wiki/meta/lint-report-2026-07-29.md",
+    "wiki/concepts/ManageEngine.md",
     "wiki/daily/_index.md",
     "Untitled.canvas",
-    "wiki/sources/vtv-khao-sat-quy-trinh-t7-2026.md",
     "outputs/page-7.jpg",
     "outputs/page-6.jpg",
     "outputs/page-5.jpg",
@@ -214,7 +229,6 @@
     "outputs/page-3.jpg",
     "outputs/page-2.jpg",
     "outputs/page-1.jpg",
-    "outputs/Ke-hoach-tu-hoc-ManageEngine.pdf",
     "outputs/lu28368xr67p.tmp",
     "outputs/Ke-hoach-tu-hoc-ManageEngine.docx",
     "outputs/build-ke-hoach-manageengine.js",
@@ -223,21 +237,8 @@
     "outputs/node_modules/@types/node/zlib/iter.d.ts",
     "outputs/node_modules/@types/node/zlib",
     "outputs/node_modules/@types/node/web-globals/url.d.ts",
-    "outputs/node_modules/@types/node/web-globals/timers.d.ts",
     "outputs/node_modules/docx/README.md",
     "outputs/node_modules/jszip/graph.svg",
-    "outputs/node_modules/jszip/sponsors.md",
-    "outputs/node_modules/jszip/CHANGES.md",
-    "outputs/node_modules/pako/README.md",
-    "outputs/node_modules/pako/CHANGELOG.md",
-    "outputs/node_modules/readable-stream/README.md",
-    "outputs/node_modules/readable-stream/GOVERNANCE.md",
-    "outputs/node_modules/readable-stream/CONTRIBUTING.md",
-    "outputs/node_modules/readable-stream/doc/wg-meetings/2015-01-30.md",
-    "outputs/node_modules/xml/readme.md",
-    "outputs/node_modules/nanoid/README.md",
-    "outputs/node_modules/sax/README.md",
-    "outputs/node_modules/sax/LICENSE.md",
     "Untitled 1.canvas",
     "assets/social-preview.png",
     "assets/diagrams/multi-writer-locking.svg"

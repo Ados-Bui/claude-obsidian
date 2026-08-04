@@ -83,6 +83,7 @@ Navigation: [[overview]] | [[log]] | [[hot]] | [[dashboard]] | [[Wiki Map]] | [[
 
 ## References
 
+- [[servicedesk-cmdb-ci-types]] — ServiceDesk Plus CMDB CI Type: vị trí tạo (Admin → CMDB → CI Types) + cây nhánh Computer (Server/Workstation) (status: developing)
 - [[server-naming-convention]] — quy tắc đặt tên server: `[fc/op][s][l/w][name+service]` (status: developing)
 
 ---

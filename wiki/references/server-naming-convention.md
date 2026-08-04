@@ -2,7 +2,7 @@
 type: reference
 title: "Server Naming Convention"
 created: 2026-07-21
-updated: 2026-07-21
+updated: 2026-08-04
 tags:
   - reference
   - naming-convention
@@ -50,6 +50,25 @@ Quy tắc đặt tên server nội bộ. Tên ghép liền không dấu, đọc 
 - `w` → windows
 - `web` → service
 - `bmefcu` → name
+
+## Ký hiệu thiết bị mạng / endpoint
+
+Ngoài server, một số thành phần hạ tầng dùng ký hiệu ghép bằng dấu gạch ngang `-`, đọc từ trái sang phải.
+
+| Ký hiệu | Ý nghĩa                                   |
+| ------- | ----------------------------------------- |
+| `cp`    | check point (tường lửa Check Point)       |
+| `gw`    | gateway                                   |
+| `fcd`   | FPT computer devices (máy người dùng FPT) |
+
+### Ví dụ
+
+**`cp-gw-fcd`**
+- `cp` → check point
+- `gw` → gateway
+- `fcd` → FPT computer devices (máy người dùng FPT)
+
+→ Đọc là: gateway Check Point đứng trước lớp máy người dùng FPT (endpoint FPT đi ra ngoài qua gateway Check Point).
 
 ## Điểm cần chốt
 
