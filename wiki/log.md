@@ -236,3 +236,13 @@ Parse recent entries: `grep "^## \[" wiki/log.md | head -10`
 - Plugin: claude-obsidian v1.1.0
 - Structure: seed files + first ingest complete
 - Skills: wiki, wiki-ingest, wiki-query, wiki-lint, save, autoresearch
+
+## [2026-08-06] note | Kế hoạch Install Bản vá Lỗ hổng (VUL)
+- Type: reference/plan
+- Location: wiki/references/vul-patch-install-plan.md
+- From: note nhanh của Khánh — quy trình test bản vá trên máy ảo, push (cần reset) vs approve (không reset), tắt auto-patch, gửi mail có 2 deadline + người liên quan + hậu quả. TODO: k8s ID (hỏi anh Quang), đẩy toàn bộ k8s lên.
+
+## [2026-08-06] update | Kế hoạch VUL — mở rộng bản đầy đủ 6 mục
+- Type: reference/plan
+- Location: wiki/references/vul-patch-install-plan.md
+- From: Khánh cấp bản refine đầy đủ — Mục tiêu, Input/Output, Bước chuẩn bị 1 lần, vòng lặp 4 bước (Approve → test VM → nhánh A reset/không reset, nhánh B fail→phân tích), nội dung email (người liên quan + 2 deadline + hệ quả), 2 lưu đồ (mermaid + text). status: draft→active. k8s TODO giữ ở section riêng.

@@ -11,10 +11,10 @@
             "id": "a89a158194d55750",
             "type": "leaf",
             "state": {
-              "type": "empty",
+              "type": "graph",
               "state": {},
-              "icon": "lucide-file",
-              "title": "New tab"
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
             }
           }
         ]
@@ -176,7 +176,7 @@
       "bases:Create new base": false
     }
   },
-  "active": "620bcc43eefedddd",
+  "active": "a89a158194d55750",
   "lastOpenFiles": [
     "Welcome.md"
   ]
