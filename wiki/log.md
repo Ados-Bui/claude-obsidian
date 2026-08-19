@@ -19,6 +19,11 @@ Navigation: [[index]] | [[hot]] | [[overview]]
 
 Append-only. New entries go at the TOP. Never edit past entries.
 
+## [2026-08-18] save | ManageEngine CMDB — CI Class Hierarchy (đầy đủ)
+- Type: reference
+- Location: wiki/references/manageengine-cmdb-ci-class-hierarchy.md
+- From: cây phân cấp toàn bộ CI class CMDB ManageEngine người dùng dán vào
+
 ## [2026-08-04] save | ServiceDesk Plus — CMDB CI Types (Computer branch)
 - Type: reference
 - Location: wiki/references/servicedesk-cmdb-ci-types.md
@@ -246,3 +251,8 @@ Parse recent entries: `grep "^## \[" wiki/log.md | head -10`
 - Type: reference/plan
 - Location: wiki/references/vul-patch-install-plan.md
 - From: Khánh cấp bản refine đầy đủ — Mục tiêu, Input/Output, Bước chuẩn bị 1 lần, vòng lặp 4 bước (Approve → test VM → nhánh A reset/không reset, nhánh B fail→phân tích), nội dung email (người liên quan + 2 deadline + hệ quả), 2 lưu đồ (mermaid + text). status: draft→active. k8s TODO giữ ở section riêng.
+
+## [2026-08-19] reference | ServiceDesk Plus — 5 quy trình cốt lõi
+- Type: reference
+- Location: wiki/references/servicedesk-plus-processes.md
+- From: yêu cầu Khánh — tài liệu hoá 5 quy trình ManageEngine ServiceDesk Plus: Incident (khôi phục nhanh), Problem (RCA/root cause), Change (CAB + rollback), Ticket (Incident vs Service Request dưới tab Requests), CMDB/Configuration (CI + Relationship, nền cho 4 quy trình). Có sơ đồ khớp nối end-to-end. Cross-link [[ManageEngine]], [[servicedesk-cmdb-ci-types]], [[manageengine-cmdb-ci-class-hierarchy]].

@@ -83,7 +83,9 @@ Navigation: [[overview]] | [[log]] | [[hot]] | [[dashboard]] | [[Wiki Map]] | [[
 
 ## References
 
+- [[manageengine-cmdb-ci-class-hierarchy]] — cây phân cấp đầy đủ toàn bộ CI class CMDB ManageEngine (Application → Wireless) (status: developing)
 - [[servicedesk-cmdb-ci-types]] — ServiceDesk Plus CMDB CI Type: vị trí tạo (Admin → CMDB → CI Types) + cây nhánh Computer (Server/Workstation) (status: developing)
+- [[servicedesk-plus-processes]] — 5 quy trình cốt lõi: Incident, Problem, Change, Ticket, CMDB/Configuration (status: developing)
 - [[server-naming-convention]] — quy tắc đặt tên server: `[fc/op][s][l/w][name+service]` (status: developing)
 
 ---

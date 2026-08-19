@@ -71,6 +71,8 @@ Tích hợp với Endpoint Central và OpManager: alert từ OpManager tự đ�
 
 → **[[Checklist Hiện trạng ServiceDesk Plus]]** — bảng kiểm tra: incident/SLA, problem/change, asset/CMDB, tự động hóa, data archiving.
 
+→ **[[servicedesk-plus-processes]]** — 5 quy trình cốt lõi giải thích chi tiết: Incident, Problem, Change, Ticket, CMDB/Configuration + cách khớp nối.
+
 ## Vòng lặp tích hợp
 
 ```
