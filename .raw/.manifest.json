@@ -2,8 +2,41 @@
   "version": 1,
   "created": "2026-04-23",
   "description": "Ingest delta tracker and address map for the claude-obsidian vault. Do not hand-edit; wiki-ingest maintains this.",
-  "sources": {},
+  "sources": {
+    ".raw/AI_Workspace/agents-loops-graphs-2026-08-05.md": {
+      "hash": "18f0fde5d2094f46834ff033f7fdb96d",
+      "ingested_at": "2026-08-28",
+      "pages_created": [
+        "wiki/sources/agents-loops-graphs.md",
+        "wiki/entities/Mahaximus.md",
+        "wiki/concepts/Agentic Levels.md",
+        "wiki/concepts/Agent Loop.md",
+        "wiki/concepts/Agent Memory Checkpoint.md",
+        "wiki/concepts/Node Contract.md",
+        "wiki/concepts/Fake Edge Test.md",
+        "wiki/concepts/Diamond Pattern.md",
+        "wiki/concepts/Fresh-Context Checker.md"
+      ],
+      "pages_updated": [
+        "wiki/index.md",
+        "wiki/log.md",
+        "wiki/hot.md",
+        "wiki/concepts/_index.md",
+        "wiki/entities/_index.md",
+        "wiki/sources/_index.md"
+      ]
+    }
+  },
   "address_map": {
-    "wiki/concepts/DragonScale Memory.md": "c-000001"
+    "wiki/concepts/DragonScale Memory.md": "c-000001",
+    "wiki/sources/agents-loops-graphs.md": "c-000003",
+    "wiki/entities/Mahaximus.md": "c-000004",
+    "wiki/concepts/Agentic Levels.md": "c-000005",
+    "wiki/concepts/Agent Loop.md": "c-000006",
+    "wiki/concepts/Agent Memory Checkpoint.md": "c-000007",
+    "wiki/concepts/Node Contract.md": "c-000008",
+    "wiki/concepts/Fake Edge Test.md": "c-000009",
+    "wiki/concepts/Diamond Pattern.md": "c-000010",
+    "wiki/concepts/Fresh-Context Checker.md": "c-000011"
   }
 }

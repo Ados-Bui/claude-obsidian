@@ -1,7 +1,7 @@
 ---
 type: meta
 title: "Hot Cache"
-updated: 2026-07-20T00:00:00
+updated: 2026-08-28T00:00:00
 tags:
   - meta
   - hot-cache
@@ -19,6 +19,8 @@ related:
 Navigation: [[index]] | [[log]] | [[overview]]
 
 ## Last Updated
+
+2026-08-28: **Ingested [[agents-loops-graphs]]** — bài dài trên X của [[Mahaximus]] (2026-08-05, 462 dòng) về ba lớp kiến trúc xếp chồng: agent, loop, graph. 8 trang mới: 1 source, 1 entity, 7 concept (Agentic Levels, Agent Loop, Agent Memory Checkpoint, Node Contract, Fake Edge Test, Diamond Pattern, Fresh-Context Checker). Addresses `c-000003`..`c-000011`. 5 nguyên tắc bất biến của Cybersecurity Report v2 map 1-1 vào nguồn. 1 contradiction (loop tự chấm vi phạm fresh-context checker), 2 gaps (graph thiếu metric, self-review claim thiếu citation).
 
 2026-08-06: **Updated [[vul-patch-install-plan]]** — bản đầy đủ 6 mục: Mục tiêu, Input/Output, Bước chuẩn bị 1 lần (tắt auto-patch + dựng VM + mẫu mail), vòng lặp 4 bước cho từng VUL (Approve → test VM → nhánh A: reset→PUSH+mail / không reset→APPROVE; nhánh B: fail→phân tích, test lại), nội dung email (người liên quan + Deadline 1 + Deadline 2 + hệ quả nếu không làm), lưu đồ mermaid + text. status: active. TODO k8s (ID hỏi anh Quang, đẩy k8s lên) giữ ở section riêng.
 

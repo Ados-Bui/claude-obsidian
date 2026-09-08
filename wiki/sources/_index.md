@@ -29,7 +29,7 @@ All source pages — summaries of ingested documents, transcripts, articles, and
 
 ## Articles
 
-<!-- Add article source pages here -->
+- [[agents-loops-graphs|Agents, Loops, Graphs]] — 2026-08-05 | [[Mahaximus]] trên X | ba lớp kiến trúc agent; 7 concept page + 1 entity sinh ra từ nguồn này
 
 ---
 

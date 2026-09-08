@@ -19,6 +19,17 @@ Navigation: [[index]] | [[hot]] | [[overview]]
 
 Append-only. New entries go at the TOP. Never edit past entries.
 
+## [2026-08-28] ingest | Agents, Loops, Graphs (Mahaximus, X, 2026-08-05)
+- Source: `.raw/AI_Workspace/agents-loops-graphs-2026-08-05.md` (md5 `18f0fde5d2094f46834ff033f7fdb96d`, 462 dòng)
+- Clipping gốc: `Clippings/Agents, Loops, Graphs. Everything You Need to Know in One Place..md`
+- Summary: [[agents-loops-graphs]]
+- Pages created (8): [[Mahaximus]], [[Agentic Levels]], [[Agent Loop]], [[Agent Memory Checkpoint]], [[Node Contract]], [[Fake Edge Test]], [[Diamond Pattern]], [[Fresh-Context Checker]]
+- Pages updated: [[index]], [[concepts/_index]], [[entities/_index]], [[sources/_index]], [[hot]]
+- Addresses: `c-000003` .. `c-000011` (counter 3 → 12)
+- Key insight: 5 nguyên tắc bất biến của project Cybersecurity Report Aggregation System v2 map 1-1 vào nguồn này. Nguồn đã được đem ra dùng thật trước khi được ingest.
+- Contradiction ghi nhận: loop tự chấm ở [[Agent Loop]] vi phạm chính quy tắc của [[Fresh-Context Checker]]; nguồn không nêu. Callout đặt ở [[Fresh-Context Checker]].
+- Gaps ghi nhận: phần graph không có con số định lượng nào (khác với ngưỡng keep rate 50% của loop); claim nền về AI self-review không có citation.
+
 ## [2026-08-18] save | ManageEngine CMDB — CI Class Hierarchy (đầy đủ)
 - Type: reference
 - Location: wiki/references/manageengine-cmdb-ci-class-hierarchy.md

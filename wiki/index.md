@@ -23,7 +23,7 @@ related:
 
 # Wiki Index
 
-Last updated: 2026-04-15 | Total pages: 34 | Sources ingested: 2
+Last updated: 2026-08-28 | Total pages: 43 | Sources ingested: 3
 
 Navigation: [[overview]] | [[log]] | [[hot]] | [[dashboard]] | [[Wiki Map]] | [[getting-started]]
 
@@ -53,6 +53,16 @@ Navigation: [[overview]] | [[log]] | [[hot]] | [[dashboard]] | [[Wiki Map]] | [[
 - [[Source-First Synthesis]]: provenance discipline; raw sources stay immutable while the wiki layer is synthesized and cited (status: developing)
 - [[Query-Time Retrieval]]: wiki query path synthesizes with citations; complementary to Obsidian's in-vault search (status: developing)
 
+### Agents & Orchestration
+
+- [[Agentic Levels]] — thang 4 mức từ chat tới fully autonomous; khác biệt nằm ở tools + memory + loop, không ở model (status: developing)
+- [[Agent Loop]] — PLAN/EXECUTE/CHECK/ITERATE/STOP; 4 điều kiện đáng xây; dưới 50% keep rate thì loop đắt hơn tự làm (status: developing)
+- [[Agent Memory Checkpoint]] — ba kiểu vỡ trí nhớ; buộc agent ghi state ra file thay vì giữ trong hội thoại (status: developing)
+- [[Node Contract]] — schema in/out cố định + rule reject-and-retry; điều kiện để graph chạy không cần người bàn giao (status: developing)
+- [[Fake Edge Test]] — thủ tục 5 phút tách sequence khỏi dependency; workflow nào cũng lộ 2-3 cạnh giả (status: developing)
+- [[Diamond Pattern]] — fan out rồi converge; từ khóa `workflow` + `depends_on` trong Claude Code (status: developing)
+- [[Fresh-Context Checker]] — worker không bao giờ tự kiểm tra; ba check song song trên context rỗng, đa số thắng (status: developing)
+
 ---
 
 ## Entities
@@ -65,12 +75,15 @@ Navigation: [[overview]] | [[log]] | [[hot]] | [[dashboard]] | [[Wiki Map]] | [[
 - [[kepano-obsidian-skills]] — official skills from Obsidian creator; defuddle, obsidian-bases (status: current)
 - [[Claudian-YishenTu]] — native Obsidian plugin embedding Claude Code; plan mode, @mention (status: current)
 - [[Claude SEO]] — Tier 4 Claude Code skill for SEO analysis; 23 skills, 17 agents, 30 scripts at v1.9.0 (status: evergreen)
+- [[Mahaximus]] — tác giả trên X (`@Mahaximus_`); nguồn của cụm agent/loop/graph (status: developing)
 
 ---
 
 ## Sources
 
 - [[claude-obsidian-ecosystem-research]] — 2026-04-08 | web research across 16+ repos | 8 wiki pages created
+- [[agents-loops-graphs|Agents, Loops, Graphs]] — 2026-08-05 | bài dài trên X của [[Mahaximus]] | 8 wiki pages created
+- [[vtv-khao-sat-quy-trinh-t7-2026|VTV — Khảo sát quy trình TCKT]] — T7.2026 | 5 quy trình TCKT của VTV
 
 ---
 

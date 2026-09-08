@@ -40,4 +40,18 @@ All concept pages — ideas, patterns, and frameworks extracted from sources.
 
 ---
 
+## Agents & Orchestration
+
+Từ [[agents-loops-graphs]] (2026-08-05). Ba lớp xếp chồng: agent, loop, graph.
+
+- [[Agentic Levels]] — thang 4 mức từ chat tới fully autonomous; khác biệt nằm ở tools + memory + loop, không ở model
+- [[Agent Loop]] — chu trình PLAN/EXECUTE/CHECK/ITERATE/STOP; 4 điều kiện đáng xây; ngưỡng keep rate 50%
+- [[Agent Memory Checkpoint]] — ba kiểu vỡ trí nhớ và cách buộc agent ghi state ra ngoài process
+- [[Node Contract]] — schema in/out cố định; contract trước, logic sau
+- [[Fake Edge Test]] — thủ tục 5 phút tách sequence khỏi dependency
+- [[Diamond Pattern]] — fan out rồi converge; `depends_on` là thứ duy nhất cần hiểu
+- [[Fresh-Context Checker]] — worker không bao giờ tự kiểm tra; ba check song song, đa số thắng
+
+---
+
 ## Add new concepts here as they are extracted from sources.

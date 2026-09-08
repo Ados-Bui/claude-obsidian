@@ -25,6 +25,7 @@ All entity pages — people, organizations, products, and tools.
 ## People
 
 - [[Andrej Karpathy]] — AI researcher, educator; originated the LLM Wiki pattern
+- [[Mahaximus]] — tác giả trên X (`@Mahaximus_`); gộp agent/loop/graph thành một thang xếp chồng
 
 ---
 
